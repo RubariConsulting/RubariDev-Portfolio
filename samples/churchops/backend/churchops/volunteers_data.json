@@ -1,0 +1,57 @@
+[
+  {
+    "S/N": "1",
+    "Title": "Bro",
+    "First name": "John",
+    "Last name": "Doe",
+    "Initial": "J",
+    "Phone": "5061231111",
+    "Departments": "Choir",
+    "Status": "Active",
+    "Role": "Member"
+  },
+  {
+    "S/N": "2",
+    "Title": "Sis",
+    "First name": "Jane",
+    "Last name": "Smith",
+    "Initial": "S",
+    "Phone": "5061232222",
+    "Departments": "Ushering",
+    "Status": "Inactive",
+    "Role": "HOD"
+  },
+  {
+    "S/N": "3",
+    "Title": "Bro",
+    "First name": "John",
+    "Last name": "Doe",
+    "Initial": "J",
+    "Phone": "5061231111",
+    "Departments": "Choir",
+    "Status": "Active",
+    "Role": "Member"
+  },
+  {
+    "S/N": "4",
+    "Title": "Sis",
+    "First name": "Jane",
+    "Last name": "Smith",
+    "Initial": "S",
+    "Phone": "5061232222",
+    "Departments": "Ushering",
+    "Status": "Inactive",
+    "Role": "HOD"
+  },
+  {
+    "S/N": "5",
+    "Title": "Bro",
+    "First name": "Michael",
+    "Last name": "Brown",
+    "Initial": "M",
+    "Phone": "5061233333",
+    "Departments": "Choir",
+    "Status": "Active",
+    "Role": "Member"
+  }
+]

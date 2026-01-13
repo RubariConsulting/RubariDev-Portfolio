@@ -1,0 +1,14 @@
+[
+  {
+    "name": "HF - East Side",
+    "address": "123 Real Street, Saint John, NB",
+    "lat": 45.274,
+    "lon": -66.037
+  },
+  {
+    "name": "HF - North End",
+    "address": "456 Real Ave, Saint John, NB",
+    "lat": 45.290,
+    "lon": -66.070
+  }
+]

@@ -1,0 +1,57 @@
+{% extends "admin/base_admin.html" %}
+{% block title %}Demo Request – {{ row.name }}{% endblock %}
+
+{% block breadcrumbs %}
+  <span>Admin</span> <span class="crumb-sep">›</span>
+  <a href="{{ url_for('admin.demo_requests') }}">Demo Requests</a> <span class="crumb-sep">›</span>
+  <span>{{ row.name }}</span>
+{% endblock %}
+
+{% block admin_content %}
+<section class="mk-page">
+  <div class="mk-container">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+      <h1 style="margin:0;">Demo Request</h1>
+      <a class="mk-btn" href="{{ url_for('admin.demo_requests') }}">← Back</a>
+    </div>
+
+    <div class="form-card" style="margin-top:14px;">
+      <p><b>Date:</b> {{ row.created_at.strftime("%Y-%m-%d %H:%M") if row.created_at else "" }}</p>
+      <p><b>Name:</b> {{ row.name }}</p>
+      <p><b>Email:</b> {{ row.email }}</p>
+      <p><b>Church/Org:</b> {{ row.church or "" }}</p>
+      <p><b>Role:</b> {{ row.role or "" }}</p>
+      <p><b>Status:</b> {{ row.status }}</p>
+      <p><b>IP:</b> {{ row.ip or "" }}</p>
+
+      <hr style="border:none; border-top:1px solid #e5e7eb; margin:12px 0;">
+
+      <p><b>Message</b></p>
+      <pre style="white-space:pre-wrap; margin:0;">{{ row.message or "" }}</pre>
+
+      <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+        <form method="post" action="{{ url_for('admin.demo_request_update_status', demo_id=row.id) }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <input type="hidden" name="next" value="{{ url_for('admin.demo_request_view', demo_id=row.id) }}">
+
+          <select name="status">
+            {% for s in ["new","contacted","scheduled","closed"] %}
+              <option value="{{ s }}" {% if row.status==s %}selected{% endif %}>{{ s }}</option>
+            {% endfor %}
+          </select>
+
+          <button class="mk-btn mk-btn-primary" type="submit">Update Status</button>
+        </form>
+
+        <form method="post"
+              action="{{ url_for('admin.demo_request_delete', demo_id=row.id) }}"
+              onsubmit="return confirm('Delete this request?');">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+          <input type="hidden" name="next" value="{{ url_for('admin.demo_requests') }}">
+          <button class="mk-btn" type="submit">Delete</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

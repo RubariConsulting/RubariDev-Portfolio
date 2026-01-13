@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Node (when we add frontend)
+node_modules/
+dist/
+build/
+
+# ChurchOps runtime data (DO NOT TRACK)
+backend/churchops/docs_data.json
+backend/churchops/stories_data.json
+backend/churchops/tasks_data.json
+
+# Runtime scripts modified on server
+backend/run_churchops.sh
+
+# Accidental binaries / temp
+systemctl

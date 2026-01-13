@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="{{ lang|default('en') }}">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}{{ t("ChurchOps") }}{% endblock %}</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('marketing.static', filename='marketing.css') }}">
+</head>
+
+<body class="mk-body">
+  <header class="mk-header">
+    <div class="mk-container mk-nav">
+      <a class="mk-brand" href="{{ url_for('marketing.home') }}" aria-label="{{ t('ChurchOps home') }}">
+        <img class="mk-logo" src="/static/brand/logo.svg" alt="{{ t('ChurchOps') }}">
+      </a>
+
+      <nav class="mk-links" aria-label="{{ t('Primary navigation') }}">
+        <a href="{{ url_for('marketing.features') }}">{{ t("Features") }}</a>
+        <a href="{{ url_for('marketing.pricing') }}">{{ t("Pricing") }}</a>
+        <a href="{{ url_for('marketing.about') }}">{{ t("About") }}</a>
+        <a href="{{ url_for('marketing.contact') }}">{{ t("Early access") }}</a>
+      </nav>
+
+      <div class="mk-actions" style="display:flex; gap:12px; align-items:center;">
+        <!-- Language switch -->
+        {% set _next = (request.full_path or request.path or "/") %}
+        {% if _next.endswith("?") %}
+          {% set _next = (request.path or "/") %}
+        {% endif %}
+        {% if not _next.startswith("/") %}
+          {% set _next = "/" %}
+        {% endif %}
+
+        <div class="mk-lang" style="display:flex; gap:8px; align-items:center;">
+          <span class="mk-muted" style="font-size:13px;">{{ t("Language") }}:</span>
+
+          {% if (lang|default('en')) == "fr" %}
+            <strong style="font-size:13px;">FR</strong>
+            <a class="mk-linkbtn" style="cursor:pointer;" href="{{ lang_url('en', _next) }}">EN</a>
+          {% else %}
+            <strong style="font-size:13px;">EN</strong>
+            <a class="mk-linkbtn" style="cursor:pointer;" href="{{ lang_url('fr', _next) }}">FR</a>
+          {% endif %}
+        </div>
+
+        {% if current_user.is_authenticated %}
+        <a class="mk-btn mk-btn-primary" href="/app">{{ t("Go to dashboard") }}</a>
+        {% else %}
+        <a class="mk-linkbtn" href="/login">{{ t("Sign in") }}</a>
+        <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request early access") }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  <main class="mk-main">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="mk-container" style="padding-top:16px;">
+          {% for category, msg in messages %}
+            <div style="margin-bottom:10px; padding:12px 14px; border-radius:10px; background:#fff; border:1px solid rgba(15,42,68,0.12);">
+              <strong style="text-transform:capitalize;">{{ category }}</strong>: {{ msg }}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="mk-footer">
+    <div class="mk-container mk-footergrid">
+      <div>
+        <div class="mk-footerbrand">
+          <img class="mk-logo" src="/static/brand/logo.svg" alt="{{ t('ChurchOps') }}">
+        </div>
+        <p class="mk-muted">
+          {{ t("A modern church operations platform built to bring clarity, structure, documentation, and reliable execution to ministry teams.") }}
+        </p>
+        <p class="mk-muted" style="margin:10px 0 0; font-size:13px;">
+          {{ t("Built by") }} <strong>{{ t("Rubari Consulting Ltd.") }}</strong>
+        </p>
+      </div>
+
+      <div class="mk-footlinks">
+        <div>
+          <div class="mk-foothead">{{ t("Product") }}</div>
+          <a href="{{ url_for('marketing.features') }}">{{ t("Features") }}</a>
+          <a href="{{ url_for('marketing.features') }}#documentation">{{ t("Documentation") }}</a>
+          <a href="{{ url_for('marketing.contact') }}">{{ t("Early access") }}</a>
+          <a href="{{ url_for('marketing.product') }}">{{ t("Product") }}</a>
+        </div>
+        <div>
+          <div class="mk-foothead">{{ t("Company") }}</div>
+          <a href="{{ url_for('marketing.company') }}">{{ t("Company") }}</a>
+          <a href="{{ url_for('marketing.about') }}">{{ t("About") }}</a>
+          <a href="{{ url_for('marketing.contact') }}">{{ t("Contact") }}</a>
+        </div>
+        <div>
+          <div class="mk-foothead">{{ t("Legal") }}</div>
+          <a href="{{ url_for('marketing.privacy') }}">{{ t("Privacy") }}</a>
+          <a href="{{ url_for('marketing.terms') }}">{{ t("Terms") }}</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mk-container mk-footbar">
+      <span class="mk-muted">©️ {{ 2025 }} {{ t("ChurchOps") }}. {{ t("All rights reserved.") }}</span>
+    </div>
+  </footer>
+</body>
+</html>

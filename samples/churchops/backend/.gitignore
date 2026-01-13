@@ -1,0 +1,8 @@
+# ChurchOps runtime / tenant data (do not commit)
+instance/
+churchops/tenants/
+tools/
+*.db
+*.db.BACKUP-*
+*access_log*.txt
+instance/churchops.db

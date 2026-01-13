@@ -1,0 +1,742 @@
+{
+  "admin": {
+    "overview": {
+      "view": true,
+      "edit": true
+    },
+    "attendance": {
+      "view": true,
+      "edit": true
+    },
+    "collections": {
+      "view": true,
+      "edit": true
+    },
+    "expenses": {
+      "view": true,
+      "edit": true
+    },
+    "docs": {
+      "view": true,
+      "edit": true
+    },
+    "documentation": {
+      "view": true,
+      "edit": true
+    },
+    "tasks": {
+      "view": true,
+      "edit": true
+    },
+    "epics": {
+      "view": true,
+      "edit": true
+    },
+    "stories": {
+      "view": true,
+      "edit": true
+    },
+    "programs": {
+      "view": true,
+      "edit": true
+    },
+    "action_items": {
+      "view": true,
+      "edit": true
+    },
+    "fellowships": {
+      "view": true,
+      "edit": true
+    },
+    "directory": {
+      "view": true,
+      "edit": true
+    },
+    "anniversaries": {
+      "view": true,
+      "edit": true
+    },
+    "settings": {
+      "view": true,
+      "edit": true
+    },
+    "followups": {
+      "view": true,
+      "edit": true
+    },
+    "volunteers": {
+      "view": true,
+      "edit": true
+    },
+    "transport": {
+      "view": true,
+      "edit": true
+    },
+    "resources": {
+      "view": true,
+      "edit": true
+    },
+    "backup": {
+      "view": true,
+      "edit": true
+    },
+    "admin": {
+      "view": true,
+      "edit": true
+    }
+  },
+  "super_admin": {
+    "overview": {
+      "view": true,
+      "edit": true
+    },
+    "attendance": {
+      "view": true,
+      "edit": true
+    },
+    "collections": {
+      "view": true,
+      "edit": true
+    },
+    "expenses": {
+      "view": true,
+      "edit": true
+    },
+    "docs": {
+      "view": true,
+      "edit": true
+    },
+    "documentation": {
+      "view": true,
+      "edit": true
+    },
+    "tasks": {
+      "view": true,
+      "edit": true
+    },
+    "epics": {
+      "view": true,
+      "edit": true
+    },
+    "stories": {
+      "view": true,
+      "edit": true
+    },
+    "programs": {
+      "view": true,
+      "edit": true
+    },
+    "action_items": {
+      "view": true,
+      "edit": true
+    },
+    "fellowships": {
+      "view": true,
+      "edit": true
+    },
+    "directory": {
+      "view": true,
+      "edit": true
+    },
+    "anniversaries": {
+      "view": true,
+      "edit": true
+    },
+    "settings": {
+      "view": true,
+      "edit": true
+    },
+    "followups": {
+      "view": true,
+      "edit": true
+    },
+    "volunteers": {
+      "view": true,
+      "edit": true
+    },
+    "transport": {
+      "view": true,
+      "edit": true
+    },
+    "resources": {
+      "view": true,
+      "edit": true
+    },
+    "backup": {
+      "view": true,
+      "edit": true
+    },
+    "admin": {
+      "view": true,
+      "edit": true
+    }
+  },
+  "viewer": {
+    "overview": {
+      "view": true,
+      "edit": false
+    },
+    "attendance": {
+      "view": true,
+      "edit": false
+    },
+    "collections": {
+      "view": true,
+      "edit": false
+    },
+    "expenses": {
+      "view": true,
+      "edit": false
+    },
+    "docs": {
+      "view": true,
+      "edit": false
+    },
+    "documentation": {
+      "view": true,
+      "edit": false
+    },
+    "tasks": {
+      "view": true,
+      "edit": false
+    },
+    "epics": {
+      "view": true,
+      "edit": false
+    },
+    "stories": {
+      "view": true,
+      "edit": false
+    },
+    "programs": {
+      "view": true,
+      "edit": false
+    },
+    "action_items": {
+      "view": true,
+      "edit": false
+    },
+    "fellowships": {
+      "view": true,
+      "edit": false
+    },
+    "directory": {
+      "view": true,
+      "edit": false
+    },
+    "anniversaries": {
+      "view": true,
+      "edit": false
+    },
+    "settings": {
+      "view": false,
+      "edit": false
+    },
+    "followups": {
+      "view": true,
+      "edit": false
+    },
+    "volunteers": {
+      "view": true,
+      "edit": false
+    },
+    "transport": {
+      "view": true,
+      "edit": false
+    },
+    "resources": {
+      "view": true,
+      "edit": false
+    },
+    "backup": {
+      "view": false,
+      "edit": false
+    },
+    "admin": {
+      "view": false,
+      "edit": false
+    }
+  },
+  "pastor": {
+    "overview": {
+      "view": true,
+      "edit": false
+    },
+    "attendance": {
+      "view": true,
+      "edit": false
+    },
+    "collections": {
+      "view": true,
+      "edit": false
+    },
+    "expenses": {
+      "view": true,
+      "edit": false
+    },
+    "fellowships": {
+      "view": true,
+      "edit": false
+    },
+    "docs": {
+      "view": true,
+      "edit": true
+    },
+    "documentation": {
+      "view": true,
+      "edit": true
+    },
+    "programs": {
+      "view": true,
+      "edit": true
+    },
+    "action_items": {
+      "view": true,
+      "edit": true
+    },
+    "tasks": {
+      "view": true,
+      "edit": true
+    },
+    "epics": {
+      "view": true,
+      "edit": true
+    },
+    "stories": {
+      "view": true,
+      "edit": true
+    },
+    "directory": {
+      "view": true,
+      "edit": true
+    },
+    "anniversaries": {
+      "view": true,
+      "edit": true
+    },
+    "followups": {
+      "view": true,
+      "edit": true
+    },
+    "volunteers": {
+      "view": true,
+      "edit": true
+    },
+    "transport": {
+      "view": true,
+      "edit": true
+    },
+    "resources": {
+      "view": true,
+      "edit": true
+    },
+    "settings": {
+      "view": false,
+      "edit": false
+    },
+    "backup": {
+      "view": false,
+      "edit": false
+    },
+    "admin": {
+      "view": false,
+      "edit": false
+    }
+  },
+  "hod": {
+    "overview": {
+      "view": true,
+      "edit": false
+    },
+    "attendance": {
+      "view": true,
+      "edit": false
+    },
+    "collections": {
+      "view": true,
+      "edit": false
+    },
+    "expenses": {
+      "view": true,
+      "edit": false
+    },
+    "fellowships": {
+      "view": true,
+      "edit": false
+    },
+    "directory": {
+      "view": true,
+      "edit": false
+    },
+    "anniversaries": {
+      "view": true,
+      "edit": false
+    },
+    "followups": {
+      "view": true,
+      "edit": false
+    },
+    "volunteers": {
+      "view": true,
+      "edit": false
+    },
+    "transport": {
+      "view": true,
+      "edit": false
+    },
+    "resources": {
+      "view": true,
+      "edit": false
+    },
+    "settings": {
+      "view": false,
+      "edit": false
+    },
+    "backup": {
+      "view": false,
+      "edit": false
+    },
+    "docs": {
+      "view": true,
+      "edit": false
+    },
+    "documentation": {
+      "view": true,
+      "edit": false
+    },
+    "tasks": {
+      "view": false,
+      "edit": false
+    },
+    "epics": {
+      "view": false,
+      "edit": false
+    },
+    "stories": {
+      "view": false,
+      "edit": false
+    },
+    "programs": {
+      "view": false,
+      "edit": false
+    },
+    "action_items": {
+      "view": false,
+      "edit": false
+    },
+    "admin": {
+      "view": false,
+      "edit": false
+    }
+  },
+  "minister": {
+    "overview": {
+      "view": true,
+      "edit": false
+    },
+    "attendance": {
+      "view": true,
+      "edit": false
+    },
+    "collections": {
+      "view": true,
+      "edit": false
+    },
+    "expenses": {
+      "view": true,
+      "edit": false
+    },
+    "fellowships": {
+      "view": true,
+      "edit": false
+    },
+    "directory": {
+      "view": true,
+      "edit": false
+    },
+    "anniversaries": {
+      "view": true,
+      "edit": false
+    },
+    "followups": {
+      "view": true,
+      "edit": false
+    },
+    "volunteers": {
+      "view": true,
+      "edit": false
+    },
+    "transport": {
+      "view": true,
+      "edit": false
+    },
+    "resources": {
+      "view": true,
+      "edit": false
+    },
+    "settings": {
+      "view": false,
+      "edit": false
+    },
+    "backup": {
+      "view": false,
+      "edit": false
+    },
+    "docs": {
+      "view": true,
+      "edit": false
+    },
+    "documentation": {
+      "view": true,
+      "edit": false
+    },
+    "tasks": {
+      "view": false,
+      "edit": false
+    },
+    "epics": {
+      "view": false,
+      "edit": false
+    },
+    "stories": {
+      "view": false,
+      "edit": false
+    },
+    "programs": {
+      "view": false,
+      "edit": false
+    },
+    "action_items": {
+      "view": false,
+      "edit": false
+    },
+    "admin": {
+      "view": false,
+      "edit": false
+    }
+  },
+  "departments": {
+    "finance": {
+      "attendance": {
+        "view": false,
+        "edit": false
+      },
+      "collections": {
+        "view": true,
+        "edit": true
+      },
+      "expenses": {
+        "view": true,
+        "edit": true
+      },
+      "fellowships": {
+        "view": false,
+        "edit": false
+      },
+      "docs": {
+        "view": true,
+        "edit": false
+      },
+      "documentation": {
+        "view": true,
+        "edit": false
+      },
+      "directory": {
+        "view": true,
+        "edit": false
+      },
+      "anniversaries": {
+        "view": true,
+        "edit": false
+      },
+      "programs": {
+        "view": false,
+        "edit": false
+      },
+      "action_items": {
+        "view": false,
+        "edit": false
+      },
+      "tasks": {
+        "view": false,
+        "edit": false
+      },
+      "settings": {
+        "view": false,
+        "edit": false
+      },
+      "followups": {
+        "view": false,
+        "edit": false
+      },
+      "volunteers": {
+        "view": true,
+        "edit": true
+      },
+      "transport": {
+        "view": false,
+        "edit": false
+      },
+      "resources": {
+        "view": false,
+        "edit": false
+      },
+      "backup": {
+        "view": false,
+        "edit": false
+      },
+      "admin": {
+        "view": false,
+        "edit": false
+      }
+    },
+    "ushering": {
+      "attendance": {
+        "view": true,
+        "edit": true
+      },
+      "collections": {
+        "view": true,
+        "edit": true
+      },
+      "expenses": {
+        "view": true,
+        "edit": true
+      },
+      "fellowships": {
+        "view": false,
+        "edit": false
+      },
+      "docs": {
+        "view": true,
+        "edit": false
+      },
+      "documentation": {
+        "view": true,
+        "edit": false
+      },
+      "directory": {
+        "view": true,
+        "edit": false
+      },
+      "anniversaries": {
+        "view": true,
+        "edit": false
+      },
+      "programs": {
+        "view": false,
+        "edit": false
+      },
+      "action_items": {
+        "view": false,
+        "edit": false
+      },
+      "tasks": {
+        "view": false,
+        "edit": false
+      },
+      "settings": {
+        "view": false,
+        "edit": false
+      },
+      "followups": {
+        "view": false,
+        "edit": false
+      },
+      "volunteers": {
+        "view": true,
+        "edit": true
+      },
+      "transport": {
+        "view": false,
+        "edit": false
+      },
+      "resources": {
+        "view": false,
+        "edit": false
+      },
+      "backup": {
+        "view": false,
+        "edit": false
+      },
+      "admin": {
+        "view": false,
+        "edit": false
+      }
+    },
+    "house_fellowship": {
+      "attendance": {
+        "view": false,
+        "edit": false
+      },
+      "collections": {
+        "view": false,
+        "edit": false
+      },
+      "expenses": {
+        "view": false,
+        "edit": false
+      },
+      "fellowships": {
+        "view": true,
+        "edit": true
+      },
+      "docs": {
+        "view": true,
+        "edit": false
+      },
+      "documentation": {
+        "view": true,
+        "edit": false
+      },
+      "directory": {
+        "view": true,
+        "edit": false
+      },
+      "anniversaries": {
+        "view": true,
+        "edit": false
+      },
+      "programs": {
+        "view": false,
+        "edit": false
+      },
+      "action_items": {
+        "view": false,
+        "edit": false
+      },
+      "tasks": {
+        "view": false,
+        "edit": false
+      },
+      "settings": {
+        "view": false,
+        "edit": false
+      },
+      "followups": {
+        "view": false,
+        "edit": false
+      },
+      "volunteers": {
+        "view": true,
+        "edit": true
+      },
+      "transport": {
+        "view": false,
+        "edit": false
+      },
+      "resources": {
+        "view": false,
+        "edit": false
+      },
+      "backup": {
+        "view": false,
+        "edit": false
+      },
+      "admin": {
+        "view": false,
+        "edit": false
+      }
+    }
+  }
+}

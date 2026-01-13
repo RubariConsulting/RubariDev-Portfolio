@@ -1,0 +1,64 @@
+{# backend/churchops/templates/admin/base_admin.html #}
+{% extends "base.html" %}
+
+{% block body_class %}is-admin{% endblock %}
+
+{% block content %}
+
+{# ✅ Render the same sidebar/nav as other modules
+   BUT avoid double-nav:
+   - base.html already renders nav_html when routes pass it
+   - so only call build_nav if nav_html was not provided
+#}
+{% if not nav_html %}
+  {{ build_nav(active or "admin")|safe }}
+{% endif %}
+
+<style>
+  body.is-admin .mk-header{
+    min-height: 56px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+  body.is-admin .mk-header .mk-logo,
+  body.is-admin .mk-header img.mk-logo{
+    height: 30px !important;
+    width: auto !important;
+    max-height: 30px !important;
+    transform: none !important;
+  }
+  body.is-admin .mk-header svg.mk-logo{
+    height: 30px !important;
+    width: auto !important;
+  }
+  body.is-admin .mk-header .mk-brand{
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 0 !important;
+    background: none !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+</style>
+
+<div class="admin-wrap">
+  <div class="admin-topbar">
+    <div class="admin-breadcrumbs">
+      {% block breadcrumbs %}{% endblock %}
+    </div>
+  </div>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="flash-wrap">
+        {% for cat, msg in messages %}
+          <div class="flash flash-{{cat}}">{{ msg }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  {% block admin_content %}{% endblock %}
+</div>
+
+{% endblock %}

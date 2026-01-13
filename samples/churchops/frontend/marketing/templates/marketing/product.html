@@ -1,0 +1,58 @@
+{% extends "marketing/base.html" %}
+
+{% block title %}{{ t("Product") }} · {{ t("ChurchOps") }}{% endblock %}
+
+{% block content %}
+<section class="mk-hero">
+  <div class="mk-container">
+    <div class="mk-herogrid">
+      <div>
+        <h1>{{ t("ChurchOps") }}</h1>
+        <p class="mk-lead">
+          {{ t("ChurchOps is a simple internal operating system that helps churches organize people, track activities, and support pastoral care — without the chaos of scattered spreadsheets and missed follow-ups.") }}
+        </p>
+      </div>
+    </div>
+
+    <div class="mk-card" style="margin-top:18px;">
+      <h2 style="margin:0 0 10px;">{{ t("Who ChurchOps is for") }}</h2>
+      <ul class="mk-list">
+        <li><strong>{{ t("Pastor") }}</strong> — {{ t("oversight, pastoral care support, and sensitive notes access.") }}</li>
+        <li><strong>{{ t("Church Admin") }}</strong> — {{ t("structured records, reporting, and streamlined operations.") }}</li>
+        <li><strong>{{ t("HODs / Ministers") }}</strong> — {{ t("role-based access to their approved areas.") }}</li>
+      </ul>
+
+      <h2 style="margin-top:18px; margin-bottom:10px;">{{ t("Core modules available today") }}</h2>
+      <ul class="mk-list">
+        <li><strong>{{ t("Directory") }}</strong> — {{ t("central member records and key contacts.") }}</li>
+        <li><strong>{{ t("Attendance") }}</strong> — {{ t("track services and participation.") }}</li>
+        <li><strong>{{ t("House Fellowship Attendance") }}</strong> — {{ t("fellowship-level attendance tracking.") }}</li>
+        <li><strong>{{ t("Collections") }}</strong> — {{ t("record and summarize giving.") }}</li>
+        <li><strong>{{ t("Expenses") }}</strong> — {{ t("record spending and generate summaries.") }}</li>
+        <li><strong>{{ t("Tasks / Action Items") }}</strong> — {{ t("assign, track, and close operational work.") }}</li>
+        <li><strong>{{ t("Programs") }}</strong> — {{ t("organize church programs and schedules.") }}</li>
+        <li><strong>{{ t("Follow-ups") }}</strong> — {{ t("track engagement and member care workflows.") }}</li>
+        <li><strong>{{ t("Anniversaries") }}</strong> — {{ t("record and view key dates.") }}</li>
+      </ul>
+
+      <h2 style="margin-top:18px; margin-bottom:10px;">{{ t("Privacy and access control") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("ChurchOps is built around") }} <strong>{{ t("role-based access") }}</strong>.
+        {{ t("Sensitive information is only visible to authorized leaders.") }}
+        <strong>{{ t("Pastoral prayer notes") }}</strong> {{ t("are restricted to the Pastor only.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:10px;">{{ t("Pricing") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("ChurchOps uses") }} <strong>{{ t("church-sized pricing") }}</strong> — {{ t("structured for real ministry budgets.") }}
+        {{ t("Pricing and onboarding are shared after a short demo based on your church size and needs.") }}
+      </p>
+
+      <div class="mk-ctarow" style="margin-top:18px;">
+        <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request a demo") }}</a>
+        <a class="mk-linkbtn" href="{{ url_for('marketing.home') }}">{{ t("Back to ChurchOps website") }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

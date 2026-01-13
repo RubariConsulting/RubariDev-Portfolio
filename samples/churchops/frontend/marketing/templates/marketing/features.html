@@ -1,0 +1,223 @@
+<!-- frontend/marketing/templates/marketing/features.html -->
+
+{% extends "marketing/base.html" %}
+{% block title %}{{ t("Features") }} — {{ t("ChurchOps") }}{% endblock %}
+
+{% block content %}
+
+{# ----------------------------------------------------------
+   Using your actual files in: frontend/marketing/static/img/
+   ---------------------------------------------------------- #}
+{% set HERO_SHOT = 'PHOTO-2025-12-22-08-04-33.jpg' %}
+{% set EXEC_SHOT = 'PHOTO-2025-12-22-08-04-33 2.jpg' %}
+{% set PLAN_SHOT = 'PHOTO-2025-12-22-08-04-34.jpg' %}
+{% set VIS_SHOT  = 'PHOTO-2025-12-22-08-04-34 2.jpg' %}
+
+<!-- HERO -->
+<section class="mk-featuresHero">
+  <div class="mk-container">
+    <div class="mk-featuresTop">
+      <div>
+        <h1>{{ t("Your church’s operating hub that's built for ministry teams.") }}</h1>
+        <p class="mk-lead">
+          {{ t("ChurchOps brings your people, planning, stewardship, volunteers, documentation, and reporting into one reliable system so leaders lead, teams execute, and nothing falls through the cracks.") }}
+        </p>
+
+        <div class="mk-ctarow">
+          <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request a demo") }}</a>
+          <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.contact') }}">{{ t("Talk to us") }}</a>
+        </div>
+
+        <p class="mk-subtle">
+          {{ t("Secure. Role-based access. Designed for multi-department teams.") }}
+        </p>
+      </div>
+
+      <div class="mk-shotCard" role="img" aria-label="{{ t("ChurchOps features preview screenshot") }}">
+        <img class="mk-shot"
+             src="{{ url_for('marketing.static', filename='img/' ~ HERO_SHOT) }}"
+             alt="{{ t("ChurchOps preview screenshot") }}">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CORE MODULES -->
+<section class="mk-section">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("Everything your church needs in one system") }}</h2>
+      <p class="mk-muted">{{ t("Operations, stewardship, people, and reporting that's designed to work together.") }}</p>
+    </div>
+
+    <div class="mk-grid3">
+      <div class="mk-card">
+        <div class="mk-badge">{{ t("People") }}</div>
+        <h3>{{ t("People Directory") }}</h3>
+        <p class="mk-muted">{{ t("Members, departments, contacts — organized, searchable, and easy to maintain.") }}</p>
+      </div>
+      <div class="mk-card">
+        <div class="mk-badge">{{ t("Volunteers") }}</div>
+        <h3>{{ t("Volunteer & Team Oversight") }}</h3>
+        <p class="mk-muted">{{ t("Know who is serving where, what’s pending, and what needs follow-up.") }}</p>
+      </div>
+      <div class="mk-card">
+        <div class="mk-badge">{{ t("Insights") }}</div>
+        <h3>{{ t("Dashboards & Reporting") }}</h3>
+        <p class="mk-muted">{{ t("Visibility across departments without chasing people for updates.") }}</p>
+      </div>
+
+      <div class="mk-card">
+        <div class="mk-badge">{{ t("Stewardship") }}</div>
+        <h3>{{ t("Collections") }}</h3>
+        <p class="mk-muted">{{ t("Track offerings in a consistent format built for transparency.") }}</p>
+      </div>
+      <div class="mk-card">
+        <div class="mk-badge">{{ t("Stewardship") }}</div>
+        <h3>{{ t("Expenses") }}</h3>
+        <p class="mk-muted">{{ t("Record expenses and keep the operational picture complete.") }}</p>
+      </div>
+      <div class="mk-card">
+        <div class="mk-badge">{{ t("Docs") }}</div>
+        <h3>{{ t("Documentation") }}</h3>
+        <p class="mk-muted">{{ t("Policies, SOPs, and runbooks in one place — with department-based visibility when needed.") }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXECUTION -->
+<section class="mk-section mk-alt">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("Execution") }}</h2>
+      <p class="mk-muted">{{ t("Assign work, track progress, and close loops with clear accountability.") }}</p>
+    </div>
+
+    <div class="mk-contactGrid" style="grid-template-columns: 1fr 1fr;">
+      <div>
+        <div class="mk-grid3" style="grid-template-columns: 1fr; gap: 12px;">
+          <div class="mk-card">
+            <div class="mk-badge">{{ t("Workflow") }}</div>
+            <h3>{{ t("Programs → Action Items → Tasks") }}</h3>
+            <p class="mk-muted">{{ t("Break church operations into structured work: goals, actionable cards, and trackable tasks.") }}</p>
+          </div>
+          <div class="mk-card">
+            <div class="mk-badge">{{ t("Ownership") }}</div>
+            <h3>{{ t("Clear owners & departments") }}</h3>
+            <p class="mk-muted">{{ t("Know who is responsible, what team owns it, and what’s blocking progress.") }}</p>
+          </div>
+          <div class="mk-card">
+            <div class="mk-badge">{{ t("Momentum") }}</div>
+            <h3>{{ t("Simple boards that move") }}</h3>
+            <p class="mk-muted">{{ t("Drag-and-drop status updates help teams keep work flowing without messy spreadsheets.") }}</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mk-shotCard" role="img" aria-label="{{ t("Execution screenshot") }}">
+        <img class="mk-shot"
+             src="{{ url_for('marketing.static', filename='img/' ~ EXEC_SHOT) }}"
+             alt="{{ t("Execution screenshot") }}">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANNING -->
+<section class="mk-section">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("Planning") }}</h2>
+      <p class="mk-muted">{{ t("Plan the year, organize the week, and keep every department aligned.") }}</p>
+    </div>
+
+    <div class="mk-contactGrid" style="grid-template-columns: 1fr 1fr;">
+      <div class="mk-shotCard" role="img" aria-label="{{ t("Planning screenshot") }}">
+        <img class="mk-shot"
+             src="{{ url_for('marketing.static', filename='img/' ~ PLAN_SHOT) }}"
+             alt="{{ t("Planning screenshot") }}">
+      </div>
+
+      <div>
+        <div class="mk-grid3" style="grid-template-columns: 1fr; gap: 12px;">
+          <div class="mk-card">
+            <div class="mk-badge">{{ t("Structure") }}</div>
+            <h3>{{ t("Programs that match your calendar") }}</h3>
+            <p class="mk-muted">{{ t("Build annual or quarterly programs and keep the church aligned around them.") }}</p>
+          </div>
+          <div class="mk-card">
+            <div class="mk-badge">{{ t("Consistency") }}</div>
+            <h3>{{ t("Repeatable weekly rhythm") }}</h3>
+            <p class="mk-muted">{{ t("Standardize recurring operations so nothing gets reinvented every week.") }}</p>
+          </div>
+          <div class="mk-card">
+            <div class="mk-badge">{{ t("Alignment") }}</div>
+            <h3>{{ t("One plan everyone can follow") }}</h3>
+            <p class="mk-muted">{{ t("Pastors, admins, HODs, ministers — each role sees what matters to them.") }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIBILITY -->
+<section class="mk-section mk-alt">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("Visibility") }}</h2>
+      <p class="mk-muted">{{ t("Know what’s happening across people, work, and stewardship all in one view.") }}</p>
+    </div>
+
+    <div class="mk-contactGrid" style="grid-template-columns: 1fr 1fr;">
+      <div>
+        <div class="mk-steps">
+          <div class="mk-step">
+            <div class="mk-stepnum">1</div>
+            <div>
+              <h3 style="margin:0 0 6px; color: var(--navy);">{{ t("Dashboards that tell the truth") }}</h3>
+              <p class="mk-muted" style="margin:0;">{{ t("See what’s active, blocked, and done without chasing updates.") }}</p>
+            </div>
+          </div>
+          <div class="mk-step">
+            <div class="mk-stepnum">2</div>
+            <div>
+              <h3 style="margin:0 0 6px; color: var(--navy);">{{ t("Stewardship with clarity") }}</h3>
+              <p class="mk-muted" style="margin:0;">{{ t("Collections + expenses in one place for transparent reporting.") }}</p>
+            </div>
+          </div>
+          <div class="mk-step">
+            <div class="mk-stepnum">3</div>
+            <div>
+              <h3 style="margin:0 0 6px; color: var(--navy);">{{ t("Cleaner handoffs") }}</h3>
+              <p class="mk-muted" style="margin:0;">{{ t("Everyone knows what’s next and who owns it.") }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mk-shotCard" role="img" aria-label="{{ t("Visibility screenshot") }}">
+        <img class="mk-shot"
+             src="{{ url_for('marketing.static', filename='img/' ~ VIS_SHOT) }}"
+             alt="{{ t("Visibility screenshot") }}">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="mk-section mk-cta">
+  <div class="mk-container mk-ctabox">
+    <div>
+      <h2>{{ t("Want to see ChurchOps in action?") }}</h2>
+      <p class="mk-muted">{{ t("We’ll tailor the walkthrough to your church structure and priorities.") }}</p>
+    </div>
+    <div class="mk-ctaright">
+      <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request a demo") }}</a>
+      <span class="mk-subtle">{{ t("No pressure. Just clarity.") }}</span>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

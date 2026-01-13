@@ -1,0 +1,44 @@
+{% extends "admin/base_admin.html" %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block breadcrumbs %}
+  <span>Admin</span>
+{% endblock %}
+
+{% block admin_content %}
+<section class="mk-page">
+  <div class="mk-container">
+
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;">
+      <div>
+        <h1 style="margin:0 0 6px 0;">Admin Dashboard</h1>
+        <p class="mk-muted" style="margin:0;">
+          System administration, access control, and demo requests.
+        </p>
+      </div>
+
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="mk-btn" href="/dashboard">Back to app</a>
+      </div>
+    </div>
+
+    <div class="form-card" style="margin-top:14px;">
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="mk-btn mk-btn-primary" href="{{ url_for('admin.demo_requests') }}">
+          Demo Requests
+        </a>
+
+        <a class="mk-btn" href="{{ url_for('access_settings.access_control_settings') }}">
+          Access Control
+        </a>
+
+        <a class="mk-btn" href="/backup">
+          Backup
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+{% endblock %}

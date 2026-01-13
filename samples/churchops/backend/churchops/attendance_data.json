@@ -1,0 +1,89 @@
+[
+  {
+    "date": "2025-11-07",
+    "service_type": "Power Night Service",
+    "adults": 37,
+    "teens": 17,
+    "children": 30,
+    "newcomers": 0,
+    "context": "service"
+  },
+  {
+    "date": "2025-11-09",
+    "service_type": "Sunday Service",
+    "adults": 190,
+    "teens": 50,
+    "children": 70,
+    "newcomers": 20,
+    "context": "service"
+  },
+  {
+    "date": "2025-11-19",
+    "service_type": "Wednesday Bible Study",
+    "adults": 25,
+    "teens": 17,
+    "children": 13,
+    "newcomers": 0,
+    "context": "service"
+  },
+  {
+    "context": "hf",
+    "date": "2025-11-21",
+    "fellowship": "East",
+    "adults": 12,
+    "teens": 8,
+    "children": 0,
+    "newcomers": 0,
+    "note": ""
+  },
+  {
+    "context": "hf",
+    "date": "2025-11-27",
+    "fellowship": "North",
+    "adults": 40,
+    "teens": 25,
+    "children": 0,
+    "newcomers": 0,
+    "note": ""
+  },
+  {
+    "context": "service",
+    "date": "2025-11-27",
+    "service_type": "Sunday Service",
+    "adults": 60,
+    "teens": 12,
+    "children": 30,
+    "newcomers": 12,
+    "note": ""
+  },
+  {
+    "context": "hf",
+    "date": "2025-11-28",
+    "fellowship": "North",
+    "adults": 12,
+    "teens": 5,
+    "children": 30,
+    "newcomers": 2,
+    "note": ""
+  },
+  {
+    "context": "hf",
+    "date": "2025-11-28",
+    "fellowship": "West",
+    "adults": 65,
+    "teens": 30,
+    "children": 23,
+    "newcomers": 5,
+    "note": ""
+  },
+  {
+    "context": "service",
+    "date": "2025-12-13",
+    "service_type": "Sunday Service",
+    "adults": 50,
+    "teens": 20,
+    "children": 65,
+    "newcomers": 10,
+    "note": "hdpbhughdr"
+  }
+]

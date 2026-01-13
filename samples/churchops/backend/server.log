@@ -1,0 +1,24 @@
+nohup: ignoring input
+ * Serving Flask app 'churchops'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.64.3:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 445-121-414
+192.168.64.1 - - [06/Dec/2025 03:52:31] "GET / HTTP/1.1" 200 -
+192.168.64.1 - - [06/Dec/2025 03:52:31] "[36mGET /static/style.css?v=4 HTTP/1.1[0m" 304 -
+192.168.64.1 - - [06/Dec/2025 03:52:31] "[36mGET /static/style.css?v=4 HTTP/1.1[0m" 304 -
+192.168.64.1 - - [06/Dec/2025 03:52:34] "GET /dashboard HTTP/1.1" 200 -
+192.168.64.1 - - [06/Dec/2025 03:52:34] "[36mGET /static/style.css?v=4 HTTP/1.1[0m" 304 -
+192.168.64.1 - - [06/Dec/2025 03:52:36] "GET /volunteers/summary HTTP/1.1" 200 -
+192.168.64.1 - - [06/Dec/2025 03:52:36] "[36mGET /static/style.css?v=12 HTTP/1.1[0m" 304 -
+192.168.64.1 - - [06/Dec/2025 03:52:36] "[36mGET /static/style.css?v=12 HTTP/1.1[0m" 304 -
+192.168.64.1 - - [06/Dec/2025 03:52:46] "GET /volunteers/edit/5 HTTP/1.1" 200 -
+192.168.64.1 - - [06/Dec/2025 03:52:46] "[36mGET /static/style.css?v=14 HTTP/1.1[0m" 304 -
+192.168.64.1 - - [06/Dec/2025 03:52:49] "GET /volunteers/summary HTTP/1.1" 200 -
+192.168.64.1 - - [06/Dec/2025 03:52:49] "[36mGET /static/style.css?v=12 HTTP/1.1[0m" 304 -
+192.168.64.1 - - [06/Dec/2025 03:52:49] "[36mGET /static/style.css?v=12 HTTP/1.1[0m" 304 -

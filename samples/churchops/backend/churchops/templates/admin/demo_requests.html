@@ -1,0 +1,208 @@
+{# backend/churchops/templates/admin/demo_requests.html #}
+{% extends "admin/base_admin.html" %}
+{% block title %}Demo Requests – Admin{% endblock %}
+
+{% block admin_content %}
+<section class="mk-page">
+  <div class="mk-container">
+
+    <div class="admin-head">
+      <div>
+        <h1 class="admin-title">Demo Requests</h1>
+        <p class="admin-subtitle">Update status, view details, or delete requests.</p>
+      </div>
+
+      <div class="admin-head-actions">
+        <a class="mk-btn" href="{{ url_for('admin.admin_dashboard') }}">← Admin</a>
+      </div>
+    </div>
+
+    <div class="admin-table-wrap">
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th class="col-date">Date</th>
+            <th class="col-name">Name</th>
+            <th class="col-email">Email</th>
+            <th class="col-church">Church</th>
+            <th class="col-status">Status</th>
+            <th class="col-actions">Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+        {% for r in rows %}
+          <tr>
+            <td class="col-date" style="white-space:nowrap;">
+              {{ r.created_at.strftime("%Y-%m-%d %H:%M") if r.created_at else "" }}
+            </td>
+
+            <td class="col-name">
+              <div class="cell-strong">{{ r.name }}</div>
+            </td>
+
+            <td class="col-email">
+              <div class="cell-muted">{{ r.email }}</div>
+            </td>
+
+            <td class="col-church">
+              <div class="cell-muted">{{ r.church or "" }}</div>
+            </td>
+
+            <td class="col-status">
+              <form class="status-form"
+                    method="post"
+                    action="{{ url_for('admin.demo_request_update_status', demo_id=r.id) }}">
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <input type="hidden" name="next" value="{{ request.full_path }}">
+
+                <select class="status-select" name="status" aria-label="Status">
+                  {% for s in ["new","contacted","scheduled","closed"] %}
+                    <option value="{{ s }}" {% if r.status==s %}selected{% endif %}>{{ s }}</option>
+                  {% endfor %}
+                </select>
+
+                <button class="mk-btn mk-btn-small" type="submit">Save</button>
+              </form>
+            </td>
+
+            <td class="col-actions">
+              <div class="row-actions">
+                <a class="mk-btn mk-btn-small" href="{{ url_for('admin.demo_request_view', demo_id=r.id) }}">View</a>
+
+                <form method="post"
+                      action="{{ url_for('admin.demo_request_delete', demo_id=r.id) }}"
+                      onsubmit="return confirm('Delete this request?');">
+                  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                  <input type="hidden" name="next" value="{{ request.full_path }}">
+                  <button class="mk-btn mk-btn-small mk-btn-danger" type="submit">Delete</button>
+                </form>
+              </div>
+            </td>
+          </tr>
+        {% else %}
+          <tr>
+            <td colspan="6" class="empty-row">No demo requests.</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .admin-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .admin-title{ margin:0; font-size:20px; line-height:1.2; }
+  .admin-subtitle{ margin:6px 0 0 0; color:#6b7280; font-size:13px; }
+  .admin-head-actions{ display:flex; gap:10px; flex-wrap:wrap; }
+
+  .admin-table-wrap{
+    overflow:auto;
+    border:1px solid #e5e7eb;
+    border-radius:12px;
+    background:#fff;
+  }
+
+  .admin-table{
+    width:100%;
+    border-collapse:separate;
+    border-spacing:0;
+    min-width: 820px;
+  }
+
+  .admin-table thead th{
+    text-align:left;
+    font-size:12px;
+    color:#6b7280;
+    font-weight:600;
+    padding:12px 14px;
+    border-bottom:1px solid #e5e7eb;
+    background:#fafafa;
+    position:sticky;
+    top:0;
+    z-index:1;
+  }
+
+  .admin-table tbody td{
+    padding:12px 14px;
+    border-bottom:1px solid #f3f4f6;
+    vertical-align:middle;
+  }
+
+  .admin-table tbody tr:hover td{
+    background:#fcfcff;
+  }
+
+  .cell-strong{ font-weight:600; color:#111827; }
+  .cell-muted{ color:#4b5563; }
+
+  .status-form{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    justify-content:flex-start;
+    flex-wrap:wrap;
+  }
+
+  .status-select{
+    appearance:auto;
+    padding:6px 10px;
+    border-radius:999px;
+    border:1px solid #e5e7eb;
+    background:#fff;
+    font-size:12px;
+    color:#111827;
+    min-width:120px;
+  }
+
+  .row-actions{
+    display:flex;
+    gap:10px;
+    justify-content:flex-end;
+    align-items:center;
+    flex-wrap:wrap;
+  }
+
+  /* Compact buttons (works even if mk-btn-small doesn’t exist) */
+  .mk-btn.mk-btn-small{
+    padding:6px 10px;
+    font-size:12px;
+    line-height:1;
+    border-radius:10px;
+  }
+
+  .mk-btn.mk-btn-danger{
+    border:1px solid #fecaca;
+    background:#fff;
+    color:#b91c1c;
+  }
+  .mk-btn.mk-btn-danger:hover{
+    background:#fef2f2;
+  }
+
+  .col-actions{ text-align:right; }
+  .admin-table tbody td.col-actions{ text-align:right; }
+
+  .empty-row{
+    padding:16px 14px;
+    color:#6b7280;
+    text-align:center;
+  }
+
+  /* Dark mode support (matches your theme toggle) */
+  body.dark-mode .admin-table-wrap{ background:#0b1220; border-color:rgba(55,65,81,.9); }
+  body.dark-mode .admin-table thead th{ background:#0f172a; color:#cbd5e1; border-bottom-color:rgba(55,65,81,.9); }
+  body.dark-mode .admin-table tbody td{ border-bottom-color:rgba(55,65,81,.55); color:#e5e7eb; }
+  body.dark-mode .cell-muted{ color:#cbd5e1; }
+  body.dark-mode .status-select{ background:#0b1220; color:#e5e7eb; border-color:rgba(55,65,81,.9); }
+  body.dark-mode .admin-table tbody tr:hover td{ background:rgba(255,255,255,.03); }
+</style>
+{% endblock %}

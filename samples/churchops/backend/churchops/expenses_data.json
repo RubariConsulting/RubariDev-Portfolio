@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "expense_date": "2025-11-21",
+    "category": "Utilities",
+    "amount": 3200.0,
+    "note": ""
+  },
+  {
+    "id": 2,
+    "expense_date": "2025-11-19",
+    "category": "Salaries",
+    "amount": 750.0,
+    "note": ""
+  }
+]

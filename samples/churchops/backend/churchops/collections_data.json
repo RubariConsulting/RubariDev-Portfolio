@@ -1,0 +1,139 @@
+[
+  {
+    "service_date": "2025-11-21",
+    "category": "Offerings",
+    "amount": 600.0,
+    "note": "",
+    "service_type": "Sunday Service",
+    "id": 2
+  },
+  {
+    "service_date": "2025-11-21",
+    "category": "Tithes",
+    "amount": 500.0,
+    "note": "",
+    "service_type": "Sunday Service",
+    "id": 3
+  },
+  {
+    "service_date": "2025-11-21",
+    "category": "Offerings",
+    "service_type": "Power Night Service",
+    "amount": 1000.0,
+    "note": "",
+    "id": 4
+  },
+  {
+    "service_date": "2025-11-16",
+    "category": "Offerings",
+    "service_type": "Sunday Service",
+    "amount": 7000.0,
+    "note": "",
+    "id": 5
+  },
+  {
+    "service_date": "2025-11-15",
+    "category": "Others",
+    "service_type": "Special Program",
+    "amount": 5000.0,
+    "note": "",
+    "id": 6
+  },
+  {
+    "service_date": "2025-11-16",
+    "category": "Offerings",
+    "service_type": "Sunday Service",
+    "amount": 400.0,
+    "note": "",
+    "id": 7
+  },
+  {
+    "service_date": "2025-11-16",
+    "category": "Offerings",
+    "service_type": "Sunday Service",
+    "amount": 750.0,
+    "note": "",
+    "id": 8
+  },
+  {
+    "id": 9,
+    "service_date": "2025-06-01",
+    "category": "Offerings",
+    "service_type": "Sunday Service",
+    "amount": 100.0,
+    "note": "Sample offering"
+  },
+  {
+    "id": 10,
+    "service_date": "2025-06-01",
+    "category": "Tithes",
+    "service_type": "Sunday Service",
+    "amount": 80.0,
+    "note": "Sample tithe"
+  },
+  {
+    "id": 11,
+    "service_date": "2025-06-03",
+    "category": "Offerings",
+    "service_type": "Wednesday Bible Study",
+    "amount": 40.0,
+    "note": "Midweek service"
+  },
+  {
+    "id": 12,
+    "service_date": "2025-07-01",
+    "category": "Others",
+    "service_type": "Special Program",
+    "amount": 25.0,
+    "note": "Special program seed"
+  },
+  {
+    "date": "2025-11-22",
+    "service_type": "Wednesday Bible Study",
+    "category": "Tithes",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "date": "2025-11-22",
+    "service_type": "Sunday Service",
+    "category": "Offerings",
+    "amount": 200.0,
+    "note": ""
+  },
+  {
+    "date": "2025-10-15",
+    "service_type": "Wednesday Bible Study",
+    "category": "Offerings",
+    "amount": 200.0,
+    "note": ""
+  },
+  {
+    "date": "2025-09-03",
+    "service_type": "Wednesday Bible Study",
+    "category": "Tithes",
+    "amount": 500.0,
+    "note": ""
+  },
+  {
+    "date": "2025-10-19",
+    "service_type": "Sunday Service",
+    "category": "Offerings",
+    "amount": 600.0,
+    "note": ""
+  },
+  {
+    "date": "2025-11-09",
+    "service_type": "Sunday Service",
+    "category": "Offerings",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "service_date": "2025-12-15",
+    "service_type": "Sunday Service",
+    "category": "Offerings",
+    "amount": 2000.0,
+    "note": ""
+  }
+]

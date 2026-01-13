@@ -1,0 +1,64 @@
+{% extends "marketing/base.html" %}
+
+{% block title %}{{ t("Privacy Policy") }} · {{ t("ChurchOps") }}{% endblock %}
+
+{% block content %}
+<section class="mk-hero">
+  <div class="mk-container">
+    <div class="mk-herogrid">
+      <div>
+        <h1>{{ t("Privacy Policy") }}</h1>
+        <p class="mk-lead">
+          {{ t("ChurchOps is designed to protect sensitive church information. This policy explains what we collect, how we use it, and how we keep it secure.") }}
+        </p>
+      </div>
+    </div>
+
+    <div class="mk-card" style="margin-top:18px;">
+      <h2 style="margin:0 0 8px;">{{ t("1. What ChurchOps stores") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("ChurchOps stores the information entered by authorized church leaders, such as member directory details, attendance records, finance records (collections and expenses), tasks, follow-ups, programs, anniversaries, and related operational data.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("2. Pastoral notes") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("Where enabled,") }} <strong>{{ t("pastoral prayer notes") }}</strong> {{ t("may be stored in ChurchOps.") }}
+        {{ t("These notes are restricted to the") }} <strong>{{ t("Pastor only") }}</strong> {{ t("through role-based access controls.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("3. Data sharing") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("We do") }} <strong>{{ t("not") }}</strong> {{ t("sell, trade, or share church data with third parties for marketing or advertising.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("4. Data hosting") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("ChurchOps uses a") }} <strong>{{ t("secure cloud architecture") }}</strong>.
+        {{ t("Access is restricted and protected using modern security practices appropriate for internal church administration tools.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("5. Access control") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("Access to ChurchOps is controlled by the church through") }} <strong>{{ t("role-based permissions") }}</strong>.
+        {{ t("Only authorized users can access approved areas. Sensitive information is restricted by role.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("6. Data export and deletion") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("A church may request a") }} <strong>{{ t("data export") }}</strong> {{ t("and/or") }} <strong>{{ t("deletion") }}</strong> {{ t("of its data.") }}
+        {{ t("Requests will be handled within a reasonable time, subject to identity verification and administrative confirmation.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("7. Contact") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("For privacy questions or data requests, contact the ChurchOps team through your onboarding channel or the website contact form.") }}
+      </p>
+
+      <div class="mk-ctarow" style="margin-top:18px;">
+        <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.terms') }}">{{ t("Read Terms of Service") }}</a>
+        <a class="mk-linkbtn" href="{{ url_for('marketing.home') }}">{{ t("Back to ChurchOps website") }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

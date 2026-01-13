@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}ChurchOps{% endblock %}</title>
+
+  <!-- App UI -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=3" />
+
+  <!-- ✅ Admin overrides (safe to load globally; only affects body.is-admin selectors) -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}?v=1" />
+
+  <!-- Marketing / Admin mk-* styles -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='marketing/marketing.css') }}">
+</head>
+
+<body class="{% block body_class %}{% endblock %}">
+
+  {# ❌ NAV REMOVED FROM BASE
+     Nav must be rendered explicitly by templates (e.g. admin/base_admin.html)
+     This fixes the double-nav issue.
+  #}
+
+  <main class="page-body">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="app-footer">
+    <div class="app-footer-inner">
+      <div class="app-footer-left">
+        <span class="footer-brand">ChurchOps</span>
+        <span class="footer-separator">•</span>
+        <span class="footer-tagline">Church management made simple</span>
+      </div>
+      <div class="app-footer-right">
+        <span>©️ <span id="footerYear"></span></span>
+        <span class="footer-separator">•</span>
+        <span class="footer-powered">Built by <span class="footer-rubari">Rubari Consulting Ltd.</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var el = document.getElementById('footerYear');
+      if (el) el.textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>

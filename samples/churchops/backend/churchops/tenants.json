@@ -1,0 +1,4 @@
+[
+  {"id":"demo","name":"Demo Tenant","is_demo":true},
+  {"id":"rccg-por","name":"RCCG POR (Live)","is_demo":false}
+]

@@ -1,0 +1,17 @@
+{
+  "admin": {
+    "password_hash": "03130d3275ca44c583a274aa250c4b8dc696de22719e553d5aa8378e2d1e2cfc",
+    "role": "admin",
+    "department": ""
+  },
+  "pastor": {
+    "password_hash": "03130d3275ca44c583a274aa250c4b8dc696de22719e553d5aa8378e2d1e2cfc",
+    "role": "pastor",
+    "department": ""
+  },
+  "HOD": {
+    "password_hash": "03130d3275ca44c583a274aa250c4b8dc696de22719e553d5aa8378e2d12cfc",
+    "role": "head of department",
+    "department": "HOD"
+}
+}

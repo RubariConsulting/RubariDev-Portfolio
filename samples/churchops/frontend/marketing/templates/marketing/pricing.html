@@ -1,0 +1,177 @@
+{% extends "marketing/base.html" %}
+{% block title %}{{ t("Pricing") }} — {{ t("ChurchOps") }}{% endblock %}
+
+{% block content %}
+<section class="mk-page">
+  <div class="mk-container">
+    <div class="mk-pagehead">
+      <div>
+        <h1>{{ t("Simple pricing that scales with your church") }}</h1>
+        <p class="mk-muted">{{ t("Start with what you need today. Upgrade when your team grows.") }}</p>
+      </div>
+
+      <div class="mk-pageheadActions">
+        <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.features') }}">{{ t("View features") }}</a>
+        <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request a demo") }}</a>
+      </div>
+    </div>
+
+    <div class="mk-pricingGrid">
+      <!-- Starter -->
+      <article class="mk-priceCard">
+        <div class="mk-priceTop">
+          <div>
+            <div class="mk-pricePlan">{{ t("Starter") }}</div>
+            <div class="mk-muted mk-priceSub">{{ t("For small teams getting organized") }}</div>
+          </div>
+          <div class="mk-priceTag">{{ t("Most churches start here") }}</div>
+        </div>
+
+        <div class="mk-price">
+          <span class="mk-priceAmt">{{ t("Free") }}</span>
+          <span class="mk-priceMeta">{{ t("to evaluate") }}</span>
+        </div>
+
+        <ul class="mk-priceList">
+          <li>{{ t("People directory") }}</li>
+          <li>{{ t("Basic attendance tracking") }}</li>
+          <li>{{ t("Tasks & action items") }}</li>
+          <li>{{ t("Role-based access") }}</li>
+        </ul>
+
+        <div class="mk-priceCta">
+          <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request a demo") }}</a>
+          <div class="mk-muted mk-priceNote">{{ t("We’ll help you set it up the right way.") }}</div>
+        </div>
+      </article>
+
+      <!-- Growth -->
+      <article class="mk-priceCard mk-priceCardFeatured">
+        <div class="mk-priceTop">
+          <div>
+            <div class="mk-pricePlan">{{ t("Growth") }}</div>
+            <div class="mk-muted mk-priceSub">{{ t("For multi-department execution") }}</div>
+          </div>
+          <div class="mk-priceBadge">{{ t("Recommended") }}</div>
+        </div>
+
+        <div class="mk-price">
+          <span class="mk-priceAmt">{{ t("Custom") }}</span>
+          <span class="mk-priceMeta">{{ t("based on size") }}</span>
+        </div>
+
+        <ul class="mk-priceList">
+          <li>{{ t("Everything in Starter") }}</li>
+          <li>{{ t("Department workflows") }}</li>
+          <li>{{ t("Dashboards & reporting") }}</li>
+          <li>{{ t("Priority support") }}</li>
+        </ul>
+
+        <div class="mk-priceCta">
+          <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Talk to us") }}</a>
+          <div class="mk-muted mk-priceNote">{{ t("We’ll recommend the right plan for your team.") }}</div>
+        </div>
+      </article>
+
+      <!-- Enterprise -->
+      <article class="mk-priceCard">
+        <div class="mk-priceTop">
+          <div>
+            <div class="mk-pricePlan">{{ t("Enterprise") }}</div>
+            <div class="mk-muted mk-priceSub">{{ t("For large churches with governance needs") }}</div>
+          </div>
+          <div class="mk-priceTag">{{ t("Advanced controls") }}</div>
+        </div>
+
+        <div class="mk-price">
+          <span class="mk-priceAmt">{{ t("Custom") }}</span>
+          <span class="mk-priceMeta">{{ t("engagement") }}</span>
+        </div>
+
+        <ul class="mk-priceList">
+          <li>{{ t("Everything in Growth") }}</li>
+          <li>{{ t("Advanced permissions & audit") }}</li>
+          <li>{{ t("Dedicated onboarding") }}</li>
+          <li>{{ t("Custom integrations") }}</li>
+        </ul>
+
+        <div class="mk-priceCta">
+          <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.contact') }}">{{ t("Request a quote") }}</a>
+          <div class="mk-muted mk-priceNote">{{ t("Designed for accountability and scale.") }}</div>
+        </div>
+      </article>
+    </div>
+
+    <section class="mk-section mk-alt" style="padding: 26px 0; margin-top: 22px; border-radius: var(--radius);">
+      <div class="mk-container">
+        <div class="mk-grid3">
+          <div class="mk-card">
+            <h3>{{ t("Clear roles & access") }}</h3>
+            <p class="mk-muted">{{ t("Admins, pastors, HODs, ministers — each sees what they need.") }}</p>
+          </div>
+          <div class="mk-card">
+            <h3>{{ t("Fast onboarding") }}</h3>
+            <p class="mk-muted">{{ t("We guide setup so your workflows work from day one.") }}</p>
+          </div>
+          <div class="mk-card">
+            <h3>{{ t("No chaos, just clarity") }}</h3>
+            <p class="mk-muted">{{ t("Run the week with confidence — tasks, attendance, events, and reporting.") }}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mk-section">
+      <div class="mk-container">
+        <div class="mk-sectionhead">
+          <h2>{{ t("FAQ") }}</h2>
+          <p class="mk-muted">{{ t("The common questions churches ask before getting started.") }}</p>
+        </div>
+
+        <div class="mk-faq">
+          <details class="mk-faqItem">
+            <summary>{{ t("Do you offer onboarding help?") }}</summary>
+            <div class="mk-faqBody mk-muted">
+              {{ t("Yes — we’ll help you set up roles, departments, and workflows so ChurchOps fits your real operations.") }}
+            </div>
+          </details>
+
+          <details class="mk-faqItem">
+            <summary>{{ t("Can we start small and expand later?") }}</summary>
+            <div class="mk-faqBody mk-muted">
+              {{ t("Absolutely. Start with core features, then add departments, reporting, and advanced controls as you grow.") }}
+            </div>
+          </details>
+
+          <details class="mk-faqItem">
+            <summary>{{ t("Is ChurchOps secure?") }}</summary>
+            <div class="mk-faqBody mk-muted">
+              {{ t("ChurchOps is built around role-based access and controlled visibility, so sensitive information stays protected.") }}
+            </div>
+          </details>
+
+          <details class="mk-faqItem">
+            <summary>{{ t("How do we get a quote?") }}</summary>
+            <div class="mk-faqBody mk-muted">
+              {{ t("Use the demo request form and tell us your church size and what you want to manage — we’ll respond quickly.") }}
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="mk-section mk-cta">
+      <div class="mk-container mk-ctabox">
+        <div>
+          <h2>{{ t("Want a plan that fits your church?") }}</h2>
+          <p class="mk-muted">{{ t("We’ll recommend the simplest setup that solves your real weekly needs.") }}</p>
+        </div>
+        <div class="mk-ctaright">
+          <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request a demo") }}</a>
+          <span class="mk-subtle">{{ t("No pressure. Just clarity.") }}</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+{% endblock %}

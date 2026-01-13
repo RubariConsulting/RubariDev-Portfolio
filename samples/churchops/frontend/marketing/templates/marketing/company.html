@@ -1,0 +1,46 @@
+{% extends "marketing/base.html" %}
+
+{% block title %}{{ t("Company") }} · {{ t("ChurchOps") }}{% endblock %}
+
+{% block content %}
+<section class="mk-hero">
+  <div class="mk-container">
+    <div class="mk-herogrid">
+      <div>
+        <h1>{{ t("Company") }}</h1>
+        <p class="mk-lead">
+          {{ t("ChurchOps is a product built to help churches run smoothly, protect sensitive information, and support pastoral care.") }}
+        </p>
+      </div>
+    </div>
+
+    <div class="mk-card" style="margin-top:18px;">
+      <h2 style="margin:0 0 8px;">{{ t("Product ownership") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        <strong>{{ t("ChurchOps") }}</strong> {{ t("is a product of") }} <strong>{{ t("Rubari Consulting Ltd.") }}</strong>
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("About Rubari Consulting") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("Rubari Consulting builds practical digital tools that help organizations operate better — with strong focus on usability, security, automation, and real-world adoption.") }}
+      </p>
+
+      <div class="mk-card" style="margin-top:14px;">
+        <p class="mk-muted" style="margin:0;">
+          {{ t("Website:") }}
+          <a href="https://www.rubariconsulting.com" target="_blank" rel="noopener">www.rubariconsulting.com</a><br/>
+          {{ t("Founder:") }} <strong>Ekene Stephen Isiuwe</strong><br/>
+          {{ t("Based in:") }} <strong>Canada</strong>
+        </p>
+      </div>
+
+      <div class="mk-ctarow" style="margin-top:18px;">
+        <a class="mk-btn mk-btn-secondary" href="https://www.rubariconsulting.com" target="_blank" rel="noopener">
+          {{ t("Visit Rubari Consulting") }}
+        </a>
+        <a class="mk-linkbtn" href="{{ url_for('marketing.home') }}">{{ t("Back to ChurchOps website") }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,499 @@
+[
+  {
+    "id": "epic_2026_01_03_leadership_meeting_virtual",
+    "title": "Leadership Meeting – Virtual",
+    "description": "Scheduled: Saturday Jan 3, 2026",
+    "owner": "Pastor’s office / Sister Ikeola",
+    "start_date": "2026-01-03",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_01_04_annual_thanksgiving_service",
+    "title": "Annual Thanksgiving Service",
+    "description": "Scheduled: Sunday Jan 4, 2026",
+    "owner": "Pastor’s office & Admin",
+    "start_date": "2026-01-04",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_01_17_workers_retreat",
+    "title": "Workers’ Retreat",
+    "description": "Scheduled: Saturday Jan 17, 2026",
+    "owner": "Pastor’s office & Admin",
+    "start_date": "2026-01-17",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_01_30_you_and_your_health_weekend",
+    "title": "You and your health weekend",
+    "description": "Scheduled: Friday Jan 30 – Sunday Feb 1, 2026",
+    "owner": "Dcn Ademola & Team & Admin",
+    "start_date": "2026-01-30",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_02_06_praise_weekend",
+    "title": "Praise Weekend",
+    "description": "Scheduled: Friday Feb 6 – Sunday Feb 8, 2026",
+    "owner": "Choir & Admin",
+    "start_date": "2026-02-06",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_02_15_young_adult_sunday",
+    "title": "Young Adult Sunday (February)",
+    "description": "Scheduled: Sunday Feb 15, 2026",
+    "owner": "Young Adult Exco & Admin",
+    "start_date": "2026-02-15",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_02_22_church_council_meeting",
+    "title": "Church Council Meeting",
+    "description": "Scheduled: Sunday Feb 22, 2026",
+    "owner": "Admin & Finance Team",
+    "start_date": "2026-02-22",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_02_departmental_training",
+    "title": "Departmental Training (February)",
+    "description": "Scheduled: Various dates in February 2026",
+    "owner": "Workers Directorate",
+    "start_date": "2026-02-01",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_03_01_all_nations_multicultural_sunday",
+    "title": "All Nations/Multicultural Sunday (March)",
+    "description": "Scheduled: Sunday Mar 1, 2026",
+    "owner": "Choir & Admin",
+    "start_date": "2026-03-01",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_03_06_young_adult_power_night",
+    "title": "Young Adult Power Night",
+    "description": "Scheduled: Friday Mar 6, 2026",
+    "owner": "Young Adult Exco & Admin",
+    "start_date": "2026-03-06",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_03_14_leadership_meeting_in_person",
+    "title": "Leadership Meeting – In Person",
+    "description": "Scheduled: Saturday Mar 14, 2026",
+    "owner": "Pastor’s office / Sister Ikeola",
+    "start_date": "2026-03-14",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_03_15_counseling_sunday",
+    "title": "Counseling Sunday (March)",
+    "description": "Scheduled: Sunday Mar 15, 2026",
+    "owner": "Dr Timi & Admin",
+    "start_date": "2026-03-15",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_03_20_wim",
+    "title": "WIM",
+    "description": "Scheduled: Friday Mar 20 – Sunday Mar 22, 2026",
+    "owner": "Pastor Dayo",
+    "start_date": "2026-03-20",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_03_29_teenager_sunday",
+    "title": "Teenager Sunday (March)",
+    "description": "Scheduled: Sunday Mar 29, 2026",
+    "owner": "Teenager ministry & Admin",
+    "start_date": "2026-03-29",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_03_departmental_training",
+    "title": "Departmental Training (March)",
+    "description": "Scheduled: Various dates in March 2026",
+    "owner": "Workers Directorate",
+    "start_date": "2026-03-01",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_04_03_couples_retreat",
+    "title": "Couples’ Retreat",
+    "description": "Scheduled: Friday Apr 3 – Saturday Apr 4, 2026",
+    "owner": "Planning Committee & Admin",
+    "start_date": "2026-04-03",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_04_05_easter_sunday",
+    "title": "Easter Sunday",
+    "description": "Scheduled: Sunday Apr 5, 2026",
+    "owner": "Choir & Admin",
+    "start_date": "2026-04-05",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_04_12_bring_a_friend_sunday",
+    "title": "Bring a Friend to Church Sunday",
+    "description": "Scheduled: Sunday Apr 12, 2026",
+    "owner": "Admin",
+    "start_date": "2026-04-12",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_04_24_womens_conference",
+    "title": "Women’s Conference",
+    "description": "Scheduled: Friday Apr 24 – Sunday Apr 26, 2026",
+    "owner": "Women ministry exco & Admin",
+    "start_date": "2026-04-24",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_05_01_power_night",
+    "title": "Power Night (May)",
+    "description": "Scheduled: Friday May 1, 2026",
+    "owner": "Pastor’s office",
+    "start_date": "2026-05-01",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_05_10_mothers_day",
+    "title": "Mother’s Day",
+    "description": "Scheduled: Sunday May 10, 2026",
+    "owner": "Men’s Ministry excos & Admin team",
+    "start_date": "2026-05-10",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_05_17_young_adult_sunday",
+    "title": "Young Adult Sunday (May)",
+    "description": "Scheduled: Sunday May 17, 2026",
+    "owner": "Young Adult Exco & Admin",
+    "start_date": "2026-05-17",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_05_29_prayer_conference",
+    "title": "Prayer Conference",
+    "description": "Scheduled: Friday May 29 – Sunday May 31, 2026",
+    "owner": "Prayer Team / Admin team",
+    "start_date": "2026-05-29",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_06_05_teenager_power_night",
+    "title": "Teenager Power Night",
+    "description": "Scheduled: Friday Jun 5, 2026",
+    "owner": "Pastor Segun & Admin",
+    "start_date": "2026-06-05",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_06_07_all_nations_multicultural_sunday",
+    "title": "All Nations/Multicultural Sunday (June)",
+    "description": "Scheduled: Sunday Jun 7, 2026",
+    "owner": "Choir & Admin",
+    "start_date": "2026-06-07",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_06_13_leadership_meeting_virtual",
+    "title": "Leadership Meeting – Virtual (June)",
+    "description": "Scheduled: Saturday Jun 13, 2026",
+    "owner": "Pastor’s office / Sister Ikeola",
+    "start_date": "2026-06-13",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_06_14_counseling_sunday",
+    "title": "Counseling Sunday (June)",
+    "description": "Scheduled: Sunday Jun 14, 2026",
+    "owner": "Counselling Team & Admin",
+    "start_date": "2026-06-14",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_06_21_fathers_day",
+    "title": "Father’s Day",
+    "description": "Scheduled: Sunday Jun 21, 2026",
+    "owner": "Women’s Ministry excos & Admin team",
+    "start_date": "2026-06-21",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_06_24_bible_summer_camp",
+    "title": "Bible Summer Camp (Grade 6–12)",
+    "description": "Scheduled: Wed Jun 24 – Sat Jun 27, 2026",
+    "owner": "Pastor’s office & Teenager ministry & Admin",
+    "start_date": "2026-06-24",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_06_28_teenager_sunday",
+    "title": "Teenager Sunday (June)",
+    "description": "Scheduled: Sunday Jun 28, 2026",
+    "owner": "Teenager ministry & Admin",
+    "start_date": "2026-06-28",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_07_03_power_night",
+    "title": "Power Night (July)",
+    "description": "Scheduled: Friday Jul 3, 2026",
+    "owner": "Pastor’s office",
+    "start_date": "2026-07-03",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_07_05_children_day",
+    "title": "Children Day",
+    "description": "Scheduled: Sunday Jul 5, 2026",
+    "owner": "Children ministry / Admin",
+    "start_date": "2026-07-05",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_07_12_young_adult_sunday",
+    "title": "Young Adult Sunday (July)",
+    "description": "Scheduled: Sunday Jul 12, 2026",
+    "owner": "Young Adult excos",
+    "start_date": "2026-07-12",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_07_18_or_19_church_picnic",
+    "title": "Church Picnic",
+    "description": "Scheduled: Jul 18 or Jul 19, 2026 (date TBD)",
+    "owner": "Admin team / Committee",
+    "start_date": "2026-07-18",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_07_26_you_and_your_health_sunday",
+    "title": "You and your health Sunday",
+    "description": "Scheduled: Sunday Jul 26, 2026",
+    "owner": "Dcn Ademola & Team & Admin",
+    "start_date": "2026-07-26",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_08_07_young_adult_power_night",
+    "title": "Young Adult Power Night (August)",
+    "description": "Scheduled: Friday Aug 7, 2026",
+    "owner": "Young Adult Exco & Admin",
+    "start_date": "2026-08-07",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_08_16_health_and_wellness_sunday",
+    "title": "Health and Wellness Sunday",
+    "description": "Scheduled: Sunday Aug 16, 2026",
+    "owner": "Dcn Ademola & Team",
+    "start_date": "2026-08-16",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_08_17_praise_week",
+    "title": "Praise Week",
+    "description": "Scheduled: Monday Aug 17 – Sunday Aug 23, 2026",
+    "owner": "Choir / Admin",
+    "start_date": "2026-08-17",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_09_04_back_to_school_prayer",
+    "title": "Back to school Prayer",
+    "description": "Scheduled: Friday Sep 4, 2026",
+    "owner": "Pastor’s office",
+    "start_date": "2026-09-04",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_09_12_leadership_meeting_in_person",
+    "title": "Leadership Meeting – In Person (September)",
+    "description": "Scheduled: Saturday Sep 12, 2026",
+    "owner": "Pastor’s office / Sister Ikeola",
+    "start_date": "2026-09-12",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_09_13_counseling_sunday",
+    "title": "Counseling Sunday (September)",
+    "description": "Scheduled: Sunday Sep 13, 2026",
+    "owner": "Counseling Team & Admin",
+    "start_date": "2026-09-13",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_10_02_power_night",
+    "title": "Power Night (October)",
+    "description": "Scheduled: Friday Oct 2, 2026",
+    "owner": "Pastor’s office",
+    "start_date": "2026-10-02",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_10_04_all_nations_multicultural_sunday",
+    "title": "All Nations/Multicultural Sunday (October)",
+    "description": "Scheduled: Sunday Oct 4, 2026",
+    "owner": "Choir & Admin",
+    "start_date": "2026-10-04",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_10_11_young_adult_sunday",
+    "title": "Young Adult Sunday (October)",
+    "description": "Scheduled: Sunday Oct 11, 2026",
+    "owner": "Young Adult excos",
+    "start_date": "2026-10-11",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_10_16_life_conference",
+    "title": "Life Conference",
+    "description": "Scheduled: Friday Oct 16 – Sunday Oct 18, 2026",
+    "owner": "Admin team / Committee",
+    "start_date": "2026-10-16",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_10_25_teenager_sunday",
+    "title": "Teenager Sunday (October)",
+    "description": "Scheduled: Sunday Oct 25, 2026",
+    "owner": "Teenage Ministry & Admin",
+    "start_date": "2026-10-25",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_11_06_young_adult_power_night",
+    "title": "Young Adult Power Night (November)",
+    "description": "Scheduled: Friday Nov 6, 2026",
+    "owner": "Young Adult Exco & Admin",
+    "start_date": "2026-11-06",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_11_14_mens_conference",
+    "title": "Men’s Conference",
+    "description": "Scheduled: Saturday Nov 14 – Sunday Nov 15, 2026",
+    "owner": "Men ministry / Admin",
+    "start_date": "2026-11-14",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_11_28_leadership_meeting_virtual",
+    "title": "Leadership Meeting – Virtual (November)",
+    "description": "Scheduled: Saturday Nov 28, 2026",
+    "owner": "Pastor’s office / Sister Ikeola",
+    "start_date": "2026-11-28",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+
+  {
+    "id": "epic_2026_12_04_night_of_his_praise",
+    "title": "Night of His Praise",
+    "description": "Scheduled: Friday Dec 4, 2026",
+    "owner": "Pastor’s office",
+    "start_date": "2026-12-04",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_12_05_children_christmas",
+    "title": "Children Christmas",
+    "description": "Scheduled: Saturday Dec 5, 2026",
+    "owner": "Children ministry / Admin",
+    "start_date": "2026-12-05",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_12_12_christmas_carol_party",
+    "title": "Christmas Carol & Party",
+    "description": "Scheduled: Saturday Dec 12, 2026",
+    "owner": "Choir & Admin",
+    "start_date": "2026-12-12",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_12_24_christmas_eve_service",
+    "title": "Christmas Eve Service",
+    "description": "Scheduled: Thursday Dec 24, 2026",
+    "owner": "Admin / Pastor’s office",
+    "start_date": "2026-12-24",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  },
+  {
+    "id": "epic_2026_12_31_watch_night_worship_service",
+    "title": "Watch Night / Worship Service",
+    "description": "Scheduled: Thursday Dec 31, 2026",
+    "owner": "Choir & Admin / Pastor’s office",
+    "start_date": "2026-12-31",
+    "created_at": "2025-12-20T00:00:00Z",
+    "updated_at": "2025-12-20T00:00:00Z"
+  }
+]

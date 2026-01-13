@@ -1,0 +1,25 @@
+{
+  "admin": [
+    "collections:view",
+    "collections:edit",
+    "expenses:view",
+    "expenses:edit",
+    "attendance:view",
+    "attendance:edit",
+    "fellowships:view",
+    "fellowships:edit",
+    "settings:view",
+    "settings:edit"
+  ],
+  "pastor": [
+    "collections:view",
+    "expenses:view",
+    "attendance:view",
+    "fellowships:view",
+    "settings:view"
+  ],
+  "hf_leader": [
+    "fellowships:view",
+    "fellowships:edit"
+  ]
+}

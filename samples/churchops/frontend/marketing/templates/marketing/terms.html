@@ -1,0 +1,66 @@
+{% extends "marketing/base.html" %}
+
+{% block title %}{{ t("Terms of Service") }} · {{ t("ChurchOps") }}{% endblock %}
+
+{% block content %}
+<section class="mk-hero">
+  <div class="mk-container">
+    <div class="mk-herogrid">
+      <div>
+        <h1>{{ t("Terms of Service") }}</h1>
+        <p class="mk-lead">
+          {{ t("These terms explain how ChurchOps is provided and the responsibilities of each church using the platform.") }}
+        </p>
+      </div>
+    </div>
+
+    <div class="mk-card" style="margin-top:18px;">
+      <h2 style="margin:0 0 8px;">{{ t("1. Church ownership of data") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("Each church owns") }} <strong>{{ t("100% of its data") }}</strong>.
+        {{ t("ChurchOps does not claim ownership of church records, content, or pastoral notes stored in the platform.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("2. Account model") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("ChurchOps is a") }} <strong>{{ t("private, church-controlled system") }}</strong>.
+        {{ t("Each church operates in its own workspace with access restricted to authorized leaders.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("3. Acceptable use") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("Users must use ChurchOps responsibly and only for church administration and pastoral support.") }}
+        {{ t("Churches are responsible for ensuring the accuracy of the information entered by their authorized users.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("4. Pastoral judgment") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("ChurchOps is provided") }} <strong>{{ t("as-is") }}</strong>
+        {{ t("and is not a substitute for pastoral judgment, leadership decisions, or spiritual counsel. It is an administrative support tool.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("5. Service availability") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("While we aim for reliable service, occasional downtime may occur due to maintenance, upgrades, or unforeseen issues.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("6. Data export and deletion") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("A church may request a") }} <strong>{{ t("data export") }}</strong> {{ t("and/or") }} <strong>{{ t("deletion") }}</strong> {{ t("of its data.") }}
+        {{ t("Requests will be handled within a reasonable time, subject to identity verification and administrative confirmation.") }}
+      </p>
+
+      <h2 style="margin-top:18px; margin-bottom:8px;">{{ t("7. Changes") }}</h2>
+      <p class="mk-muted" style="margin:0;">
+        {{ t("These terms may be updated to improve clarity, compliance, or product operations.") }}
+        {{ t("If changes are significant, we will make reasonable effort to notify the church administrators.") }}
+      </p>
+
+      <div class="mk-ctarow" style="margin-top:18px;">
+        <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.privacy') }}">{{ t("Read Privacy Policy") }}</a>
+        <a class="mk-linkbtn" href="{{ url_for('marketing.home') }}">{{ t("Back to ChurchOps website") }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

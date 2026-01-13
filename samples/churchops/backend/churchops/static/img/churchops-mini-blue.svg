@@ -1,0 +1,8 @@
+<svg width="160" height="30" viewBox="0 0 160 30" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="14" cy="15" r="6" fill="#007BFF" />
+  <text x="28" y="20"
+        font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif"
+        font-size="16" font-weight="600" fill="#111827">
+    ChurchOps
+  </text>
+</svg>

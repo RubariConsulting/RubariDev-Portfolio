@@ -1,0 +1,148 @@
+{% extends "marketing/base.html" %}
+{% block title %}{{ t("Request Early Access") }} — {{ t("ChurchOps") }}{% endblock %}
+
+{% block content %}
+<section class="mk-contact">
+  <div class="mk-container mk-contactGrid">
+    <!-- Left: copy / trust -->
+    <div class="mk-contactCopy">
+      <h1>{{ t("Request Early Access") }}</h1>
+      <p class="mk-lead">
+        {{ t("We’re onboarding churches in small batches. Share a few details and we’ll follow up with next steps within") }}
+        <strong>{{ t("24–48 hours") }}</strong>.
+      </p>
+
+      <ul class="mk-trustList" aria-label="{{ t('What you can expect') }}">
+        <li class="mk-trustItem">
+          <span class="mk-trustDot" aria-hidden="true"></span>
+          <div>
+            <strong>{{ t("Guided setup") }}</strong>
+            <div class="mk-muted">{{ t("We’ll help you structure departments, roles, and access to match how your church operates.") }}</div>
+          </div>
+        </li>
+        <li class="mk-trustItem">
+          <span class="mk-trustDot" aria-hidden="true"></span>
+          <div>
+            <strong>{{ t("Role-based access") }}</strong>
+            <div class="mk-muted">{{ t("Pastors, admins, and ministry leaders each see what they need — nothing more.") }}</div>
+          </div>
+        </li>
+        <li class="mk-trustItem">
+          <span class="mk-trustDot" aria-hidden="true"></span>
+          <div>
+            <strong>{{ t("Feedback-driven improvement") }}</strong>
+            <div class="mk-muted">{{ t("Your input helps shape the next modules and refinements.") }}</div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="mk-contactNote mk-muted">
+        {{ t("Prefer email? Contact") }} <strong>sales@rubariconsulting.com</strong> {{ t("and we’ll follow up.") }}
+      </div>
+    </div>
+
+    <!-- Right: form card -->
+    <div class="mk-formCardWrap">
+      {% if request.args.get('sent') == '1' %}
+        <div class="mk-alert mk-alert-success" id="mk-success-alert" role="status" aria-live="polite">
+          ✅ {{ t("Thanks! Your request has been received. We’ll reach out within 24–48 hours.") }}
+
+          <div class="mk-alert-actions">
+            <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.book_demo') }}">{{ t("Book a 20-min walkthrough") }}</a>
+            <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.features') }}">{{ t("Explore features") }}</a>
+            <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.home') }}">{{ t("Back to ChurchOps website") }}</a>
+          </div>
+        </div>
+
+        <script>
+          (function () {
+            try {
+              const url = new URL(window.location.href);
+              if (url.searchParams.get("sent") === "1") {
+                url.searchParams.delete("sent");
+                window.history.replaceState({}, "", url.pathname);
+              }
+            } catch (e) {}
+
+            const el = document.getElementById("mk-success-alert");
+            if (el) {
+              setTimeout(() => {
+                el.style.transition = "opacity 220ms ease, transform 220ms ease";
+                el.style.opacity = "0";
+                el.style.transform = "translateY(-4px)";
+                setTimeout(() => el.remove(), 260);
+              }, 8000);
+            }
+          })();
+        </script>
+      {% endif %}
+
+      <div class="mk-formCard">
+        <h2 class="mk-formTitle">{{ t("Tell us about your church") }}</h2>
+        <p class="mk-muted" style="margin:0 0 12px;">
+          {{ t("Share a few details so we can onboard you smoothly.") }}
+        </p>
+
+        <form class="mk-form mk-form--clean" method="post" action="{{ url_for('marketing.contact') }}">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+
+          <div class="mk-formgrid">
+            <div>
+              <label for="church">{{ t("Church Name") }} *</label>
+              <input id="church" name="church" required placeholder="{{ t('Church name') }}" autocomplete="organization">
+            </div>
+
+            <div>
+              <label for="name">{{ t("Your Name") }} *</label>
+              <input id="name" name="name" required placeholder="{{ t('Your name') }}" autocomplete="name">
+            </div>
+
+            <div>
+              <label for="role">{{ t("Your Role") }} *</label>
+              <select id="role" name="role" required>
+                <option value="" selected disabled>{{ t("Select a role") }}</option>
+                <option value="Pastor">{{ t("Pastor") }}</option>
+                <option value="Administrator">{{ t("Administrator") }}</option>
+                <option value="Ministry Leader">{{ t("Ministry Leader") }}</option>
+                <option value="Head of Department">{{ t("Head of Department") }}</option>
+                <option value="Other">{{ t("Other") }}</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="email">{{ t("Email") }} *</label>
+              <input id="email" name="email" required type="email" placeholder="{{ t('you@church.org') }}" autocomplete="email">
+            </div>
+
+            <div>
+              <label for="phone">{{ t("Phone (optional)") }}</label>
+              <input id="phone" name="phone" placeholder="{{ t('+1 506 000 0000') }}" autocomplete="tel">
+            </div>
+
+            <div>
+              <label for="size">{{ t("Approximate Church Size (optional)") }}</label>
+              <input id="size" name="size" placeholder="{{ t('e.g., 50, 150, 400') }}">
+            </div>
+
+            <div class="mk-full">
+              <label for="message">{{ t("What would you like ChurchOps to help with? (optional)") }}</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="{{ t('Attendance tracking, people directory, tasks, events, announcements, finance…') }}"></textarea>
+            </div>
+          </div>
+
+          <div class="mk-formActions">
+            <button class="mk-btn mk-btn-primary mk-btn-block" type="submit">{{ t("Request early access") }}</button>
+            <div class="mk-muted" style="font-size:13px;">
+              {{ t("No obligation. No pressure. Just a conversation.") }}
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

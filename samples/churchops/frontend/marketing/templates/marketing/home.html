@@ -1,0 +1,238 @@
+<!-- frontend/marketing/templates/marketing/home.html -->
+
+{% extends "marketing/base.html" %}
+{% block title %}{{ t("ChurchOps — Church operations, organized") }}{% endblock %}
+
+{% block content %}
+
+{# ----------------------------------------------------------
+   ✅ HOME PAGE VISUAL
+   Put this file inside: backend/churchops/marketing/static/img/
+   and update the filename below if yours is different.
+   ---------------------------------------------------------- #}
+{% set HOME_SHOT = 'home-dashboard.jpg' %}
+
+<section class="mk-hero">
+  <div class="mk-container mk-herogrid">
+    <div>
+      <div class="mk-eyebrow">{{ t("CHURCH OPERATIONS • ONE SYSTEM") }}</div>
+
+      <h1>{{ t("Church operations, finally organized.") }}</h1>
+
+      <p class="mk-lead">
+        {{ t("ChurchOps is a simple internal operating system that helps churches organize people, track activities, and support pastoral care — without scattered spreadsheets, paper lists, or missed follow-ups.") }}
+      </p>
+
+      <div class="mk-ctarow">
+        <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request early access") }}</a>
+        <a class="mk-btn mk-btn-secondary" href="{{ url_for('marketing.features') }}">{{ t("See what it includes") }}</a>
+      </div>
+
+      <p class="mk-subtle">
+        {{ t("Currently onboarding churches in small batches. Secure. Role-based access. Built for multi-department teams.") }}
+      </p>
+
+      <div class="mk-subtle" style="margin-top:10px;">
+        <strong>{{ t("Best for:") }}</strong> {{ t("Pastors, admin teams, HODs, ministers, and volunteers who need clarity and follow-through.") }}
+      </div>
+    </div>
+
+    <!-- REAL DASHBOARD VISUAL -->
+    <div class="mk-heroCard mk-heroCard--image"
+         role="img"
+         aria-label="{{ t("ChurchOps dashboard preview") }}">
+      <img
+        src="{{ url_for('marketing.static', filename='img/' ~ HOME_SHOT) }}"
+        alt="{{ t("ChurchOps dashboard showing people, tasks, finance, and reporting") }}"
+        class="mk-heroImage">
+    </div>
+  </div>
+</section>
+
+<section class="mk-section">
+  <div class="mk-container">
+    <div class="mk-grid3">
+      <div class="mk-card">
+        <h3>{{ t("Stop juggling tools.") }}</h3>
+        <p class="mk-muted">{{ t("Replace scattered spreadsheets, chats, and paper lists with one shared system your team can trust.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("Stay aligned as a team.") }}</h3>
+        <p class="mk-muted">{{ t("Clear owners, clear status, clear next steps — so nothing gets lost between departments.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("Get visibility, fast.") }}</h3>
+        <p class="mk-muted">{{ t("See what’s happening this week across the church — and what still needs attention.") }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-section mk-alt">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("Built for real church leadership teams") }}</h2>
+      <p class="mk-muted">{{ t("Designed around how churches actually run week to week — with clear roles and clear access.") }}</p>
+    </div>
+
+    <div class="mk-grid3">
+      <div class="mk-card">
+        <h3>{{ t("Pastors") }}</h3>
+        <p class="mk-muted">{{ t("Leadership oversight and pastoral care visibility, without chasing updates.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("Church Admin") }}</h3>
+        <p class="mk-muted">{{ t("Structured records, attendance tracking, and reporting that reduces admin stress.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("HODs & Ministry Leaders") }}</h3>
+        <p class="mk-muted">{{ t("Role-based access to approved areas only — so leaders can execute without confusion.") }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-section">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("What ChurchOps helps you do") }}</h2>
+      <p class="mk-muted">{{ t("Outcomes that bring calm, clarity, and follow-through across your church.") }}</p>
+    </div>
+
+    <div class="mk-grid3">
+      <div class="mk-card">
+        <h3>{{ t("Keep an accurate directory") }}</h3>
+        <p class="mk-muted">{{ t("Know who is in your church — organized, searchable, and easy to maintain.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("Track attendance without manual collation") }}</h3>
+        <p class="mk-muted">{{ t("Capture attendance consistently and reduce spreadsheet fatigue.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("Support pastoral care with follow-through") }}</h3>
+        <p class="mk-muted">{{ t("Reduce missed follow-ups by keeping operations, tasks, and people in one place.") }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-section mk-alt">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("What’s included (MVP)") }}</h2>
+      <p class="mk-muted">{{ t("A working foundation you can build on — shaped by real church workflows.") }}</p>
+    </div>
+
+    <div class="mk-grid3">
+      <div class="mk-tile">
+        <div class="mk-badge">{{ t("People") }}</div>
+        <h3>{{ t("People Directory") }}</h3>
+        <p class="mk-muted">{{ t("Members, departments, contacts — organized, searchable, and easy to maintain.") }}</p>
+      </div>
+
+      <div class="mk-tile">
+        <div class="mk-badge">{{ t("Insights") }}</div>
+        <h3>{{ t("Attendance & Reporting") }}</h3>
+        <p class="mk-muted">{{ t("Track services and groups, spot trends, and reduce spreadsheet fatigue.") }}</p>
+      </div>
+
+      <div class="mk-tile">
+        <div class="mk-badge">{{ t("Execution") }}</div>
+        <h3>{{ t("Tasks & Action Items") }}</h3>
+        <p class="mk-muted">{{ t("Assign work, track progress, and close loops with simple accountability.") }}</p>
+      </div>
+
+      <div class="mk-tile">
+        <div class="mk-badge">{{ t("Planning") }}</div>
+        <h3>{{ t("Events & Calendar") }}</h3>
+        <p class="mk-muted">{{ t("Plan services and activities with clarity the whole team can follow.") }}</p>
+      </div>
+
+      <div class="mk-tile">
+        <div class="mk-badge">{{ t("Stewardship") }}</div>
+        <h3>{{ t("Finance Tracking") }}</h3>
+        <p class="mk-muted">{{ t("Offerings, expenses, and reporting designed for transparency and trust.") }}</p>
+      </div>
+
+      <div class="mk-tile">
+        <div class="mk-badge">{{ t("Docs") }}</div>
+        <h3>{{ t("Documentation") }}</h3>
+        <p class="mk-muted">{{ t("Store policies, SOPs, runbooks, and internal knowledge — with role-based and department restrictions.") }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-section">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("How it works") }}</h2>
+      <p class="mk-muted">{{ t("Simple setup. Clear roles. Reliable execution every week.") }}</p>
+    </div>
+
+    <div class="mk-steps">
+      <div class="mk-step">
+        <div class="mk-stepnum">1</div>
+        <div>
+          <h3>{{ t("Set up your structure") }}</h3>
+          <p class="mk-muted">{{ t("Create departments, roles, and access aligned to how your church already functions.") }}</p>
+        </div>
+      </div>
+
+      <div class="mk-step">
+        <div class="mk-stepnum">2</div>
+        <div>
+          <h3>{{ t("Invite your team") }}</h3>
+          <p class="mk-muted">{{ t("Admins, pastors, HODs, ministers — everyone sees what they need, nothing more.") }}</p>
+        </div>
+      </div>
+
+      <div class="mk-step">
+        <div class="mk-stepnum">3</div>
+        <div>
+          <h3>{{ t("Run weekly operations") }}</h3>
+          <p class="mk-muted">{{ t("Attendance, tasks, events, and reporting in one consistent workflow.") }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-section mk-alt">
+  <div class="mk-container">
+    <div class="mk-sectionhead">
+      <h2>{{ t("Why ChurchOps exists") }}</h2>
+      <p class="mk-muted">{{ t("Because churches deserve tools that respect their structure, values, and pace.") }}</p>
+    </div>
+
+    <div class="mk-grid3">
+      <div class="mk-card">
+        <h3>{{ t("Role-based access") }}</h3>
+        <p class="mk-muted">{{ t("Protect sensitive information while giving each leader the tools they need.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("Department-ready") }}</h3>
+        <p class="mk-muted">{{ t("Works across units — media, choir, ushering, welfare, children’s church, and more.") }}</p>
+      </div>
+      <div class="mk-card">
+        <h3>{{ t("Built for calm execution") }}</h3>
+        <p class="mk-muted">{{ t("Less chasing people. More follow-through. More peace of mind.") }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mk-section mk-cta">
+  <div class="mk-container mk-ctabox">
+    <div>
+      <h2>{{ t("Get early access to ChurchOps") }}</h2>
+      <p class="mk-muted">{{ t("We’ll walk you through setup and answer your questions. No pressure — just clarity.") }}</p>
+    </div>
+    <div class="mk-ctaright">
+      <a class="mk-btn mk-btn-primary" href="{{ url_for('marketing.contact') }}">{{ t("Request early access") }}</a>
+      <span class="mk-subtle">{{ t("Onboarding churches in small batches.") }}</span>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

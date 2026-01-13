@@ -1,0 +1,25 @@
+{% extends "admin/base.html" %}
+{% block title %}Demo Request #{{ row.id }}{% endblock %}
+
+{% block content %}
+  <div class="page-header">
+    <h1>Demo Request #{{ row.id }}</h1>
+    <p class="muted">{{ row.created_at.strftime("%Y-%m-%d %H:%M") if row.created_at else "" }}</p>
+  </div>
+
+  <div class="card" style="display:grid; gap:12px;">
+    <div><b>Name:</b> {{ row.name }}</div>
+    <div><b>Email:</b> {{ row.email }}</div>
+    <div><b>Church/Org:</b> {{ row.church or "-" }}</div>
+    <div><b>Role:</b> {{ row.role or "-" }}</div>
+    <div><b>IP:</b> {{ row.ip or "-" }}</div>
+    <div>
+      <b>Message:</b>
+      <pre style="white-space:pre-wrap; margin-top:8px;">{{ row.message or "" }}</pre>
+    </div>
+
+    <div style="margin-top:8px;">
+      <a class="btn" href="{{ url_for('admin.demo_requests') }}">Back to list</a>
+    </div>
+  </div>
+{% endblock %}
